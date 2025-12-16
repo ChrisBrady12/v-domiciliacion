@@ -27,7 +27,13 @@ e.preventDefault();
       <path d="M8 5v14l11-7z"/>
     </svg>    
 </button></center>
-<video id="video" src="2.mp4" controls></video>
+<video
+  id="video"
+  src="2.mp4"
+  controls
+  controlsList="nodownload noplaybackrate"
+  disablePictureInPicture>
+</video>
 <script>
 document.querySelector('video').addEventListener('contextmenu', function(e) {
 e.preventDefault();
@@ -51,3 +57,4 @@ video.play();
 </script>
 </body>
 </html>
+
